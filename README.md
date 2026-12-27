@@ -1,5 +1,7 @@
 # Nimbus Digital — Premium Garmin Weather-First Dashboard
 
+[![Downloads, newest release, stars and license](https://chrisdfennell.github.io/img/badges/repo/nimbus-watchface.svg)](https://github.com/chrisdfennell/nimbus-watchface/releases)
+
 <p align="center">
   <img src="assets/cover_image.png" alt="Nimbus Digital" width="640">
 </p>
